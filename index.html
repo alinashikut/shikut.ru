@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Alina Shikut Spatial Experience</title>
+<meta name="claude:search" content="Portfolio and services page for spatial experience design for hotels. Shows interior concepts, porcelain, installations and books, service prices and a payback calculator. Light page with thin uppercase headings.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Spatial Experience for hotels. Design and guest-experience reviews, concepts and advisory, worldwide.">
+<meta property="og:title" content="Alina Shikut · Spatial Experience for hotels">
+<meta property="og:image" content="https://shikut.ru/img/porc-window.jpg">
+<meta property="og:url" content="https://shikut.ru/">
+
+<style>
+@font-face{font-family:'Jost';font-style:normal;font-weight:200 500;font-display:swap;src:url(fonts/jost-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Jost';font-style:normal;font-weight:200 500;font-display:swap;src:url(fonts/jost-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Jost';font-style:normal;font-weight:200 500;font-display:swap;src:url(fonts/jost-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+
+:root{--paper:#F4F5F5;--white:#fff;--ink:#23272A;--soft:#565D62;--line:#D3D7D9;--f:'Jost','Futura','Century Gothic',sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--f);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;width:100%;height:auto}
+figure{margin:0;min-width:0}
+p{margin:0}a{color:inherit}
+h1,h2,h3{margin:0;font-weight:200;text-transform:uppercase;letter-spacing:.01em;line-height:1.04;text-wrap:balance}
+h1{font-size:clamp(2.7rem,7.6vw,6.6rem)}
+h2{font-size:clamp(2.2rem,5.6vw,4.6rem)}
+h3{font-size:clamp(1.5rem,2.6vw,2.1rem);font-weight:300}
+.label{font-weight:500;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(64px,9vw,128px)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.btn{display:inline-flex;justify-content:center;padding:1.05rem 2rem;font:500 .8rem/1.2 var(--f);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;background:var(--ink);color:var(--white);border:1px solid var(--ink)}
+.btn:hover{background:transparent;color:var(--ink)}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--white);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;max-width:none}
+.brand{text-decoration:none;text-transform:uppercase;letter-spacing:.14em;font-weight:400;font-size:1.05rem;line-height:1.2}
+.brand span{display:block;font-size:.66rem;letter-spacing:.2em;color:var(--soft)}
+.nav ul{display:flex;gap:34px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;text-transform:uppercase;font-size:.76rem;letter-spacing:.2em;padding-block:6px;border-bottom:1px solid transparent}
+.nav ul a:hover,.nav ul a.on{border-color:var(--ink)}
+.nav .btn{padding:.75rem 1.1rem}
+/* hero A */
+.heroA{position:relative;min-height:max(620px,calc(100vh - 70px));display:flex;align-items:flex-end;overflow:hidden}
+.heroA>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 46%}
+.heroA::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(244,245,245,.97) 0%,rgba(244,245,245,.86) 30%,rgba(244,245,245,0) 62%)}
+.heroA .wrap{position:relative;z-index:1;width:100%;padding-block:40px 56px}
+.heroA h1{max-width:13ch}
+.lead{font-size:clamp(1.15rem,2vw,1.6rem);font-weight:300;margin-bottom:12px}
+.under{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap;margin-top:28px}
+.under p{max-width:44ch}
+/* hero B */
+.trio{display:grid;grid-template-columns:repeat(3,1fr);height:min(74vh,760px);gap:4px}
+.trio img{width:100%;height:100%;object-fit:cover;min-height:0}
+.trio figure{min-height:0;overflow:hidden}
+.heroB{text-align:center;padding-block:clamp(40px,6vw,80px)}
+.heroB h1{max-width:16ch;margin:0 auto}
+.heroB .under{justify-content:center;flex-direction:column}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;background:var(--white)}
+.split>figure img{width:100%;height:100%;object-fit:cover}
+.split>figure{min-height:420px}
+.split .txt{padding:clamp(32px,6vw,96px);display:flex;flex-direction:column;justify-content:center;gap:22px}
+.split .txt p{max-width:44ch;color:var(--soft)}
+/* stats + calc */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px);margin-top:48px}
+.stat .n{font-weight:200;font-size:clamp(3.4rem,8vw,6.4rem);line-height:1;font-variant-numeric:tabular-nums}
+.stat p{border-top:1px solid var(--line);padding-top:12px;margin-top:10px;max-width:30ch}
+.src{margin-top:24px;font-size:.82rem;color:var(--soft);max-width:90ch}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);margin-top:56px;background:var(--white);padding:clamp(24px,4vw,56px)}
+.calc h3{margin-bottom:22px}
+.field{display:grid;gap:6px;margin-bottom:14px}
+.field label{display:flex;justify-content:space-between;gap:12px}
+.field output{color:var(--soft);font-variant-numeric:tabular-nums}
+input[type=number]{width:100%;padding:.6rem .75rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:400 1rem var(--f);border-radius:0}
+input[type=range]{width:100%;accent-color:var(--ink)}
+.result .big{font-weight:200;font-size:clamp(3rem,6.6vw,5.4rem);line-height:1.1;margin:8px 0 14px;font-variant-numeric:tabular-nums}
+.result .row{display:flex;justify-content:space-between;gap:12px;padding-block:10px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.result .row b{font-weight:500}
+.result .fine{margin-top:12px;font-size:.78rem;color:var(--soft)}
+/* work */
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:clamp(24px,4vw,48px)}
+.head p{color:var(--soft);max-width:40ch}
+.work{padding-block:clamp(36px,5vw,64px)}
+.work h3{margin-bottom:18px}
+.row{display:flex;gap:8px;margin-bottom:8px;align-items:flex-start}
+.row>figure{flex:var(--r) 1 0}
+.sheet{background:var(--white)}
+.sheet img{mix-blend-mode:multiply}
+.small{gap:18px;flex-wrap:wrap}
+.small>figure{flex:1 1 240px}
+.small img{aspect-ratio:4/3;object-fit:cover}
+figcaption{margin-top:8px;font-size:.85rem;color:var(--soft);line-height:1.4}
+.dark{background:var(--ink);color:var(--white)}
+.dark .head p{color:#C3C8CB}
+/* how */
+.steps{display:grid;gap:26px;margin:0;padding:0;list-style:none}
+.steps li{border-top:1px solid var(--line);padding-top:14px}
+.steps b{display:block;font-weight:400;text-transform:uppercase;letter-spacing:.16em;font-size:.9rem;margin-bottom:4px}
+/* services */
+.svcs{border-top:1px solid var(--ink)}
+details.svc{border-bottom:1px solid var(--ink)}
+details.svc>summary{display:grid;grid-template-columns:100px minmax(0,1fr) auto 24px;gap:18px;align-items:baseline;padding-block:28px;cursor:pointer;list-style:none}
+details.svc>summary::-webkit-details-marker{display:none}
+details.svc>summary::after{content:"+";font-weight:200;font-size:2.2rem;line-height:1;justify-self:end}
+details.svc[open]>summary::after{content:"–"}
+.svc .tag{display:inline-block;margin-left:12px;vertical-align:middle;border:1px solid var(--ink);padding:.3rem .6rem;font-size:.62rem}
+.svc .price{font-weight:300;font-size:clamp(1.3rem,2.6vw,2rem);white-space:nowrap}
+.svc .body{display:grid;grid-template-columns:100px minmax(0,1fr);gap:18px;padding-bottom:36px}
+.svc .body>div{grid-column:2;max-width:70ch;display:grid;gap:16px}
+.svc .lead{font-size:1.25rem;margin:0}
+.svc .cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.svc .cols b{display:block;font-weight:500;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:6px}
+.svc ul{margin:0;padding-left:1.05rem;color:var(--soft)}
+.svc .pay{font-size:.92rem;color:var(--soft)}
+.onsite{margin-top:28px;max-width:72ch;color:var(--soft)}
+.onsite b{color:var(--ink);font-weight:500}
+/* close */
+.close{display:grid;gap:28px;justify-items:start}
+.close h2{max-width:18ch}
+.close .btn{background:var(--white);color:var(--ink);border-color:var(--white)}
+.close .btn:hover{background:transparent;color:var(--white)}
+.terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;width:100%}
+.terms div{border-top:1px solid #6A7175;padding-top:14px}
+.terms b{display:block;font-weight:500}
+footer{padding-block:28px 40px;font-size:.85rem;color:var(--soft)}
+@media(max-width:860px){
+ .nav ul,.nav .btn{display:none}
+ .split,.calc,.stats,.terms{grid-template-columns:1fr}
+ .split>figure{min-height:0}
+ .trio{height:52vh}
+ .row{flex-wrap:wrap}
+ .row>figure{flex:1 1 calc(var(--r)*200px)}
+ .small>figure{flex:1 1 140px}
+ details.svc>summary{grid-template-columns:minmax(0,1fr) auto 22px;gap:8px 14px}
+ details.svc>summary .mode{grid-column:1/-1}
+ .svc .body,.svc .cols{grid-template-columns:1fr}.svc .body>div{grid-column:1}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* accent */
+:root{--accent:#1A3480}
+:root[data-accent="red"]{--accent:#761B28}
+:root[data-accent="magenta"]{--accent:#B0176A}
+.btn{background:var(--accent);border-color:var(--accent)}
+.btn:hover{color:var(--accent)}
+.lead,.stat .n,.result .big,.svc .price,.steps b,details.svc>summary::after,.onsite b{color:var(--accent)}
+.stat p,.steps li{border-top-color:var(--accent)}
+.svcs,details.svc{border-color:var(--accent)}
+.svc .tag{border-color:var(--accent);color:var(--accent)}
+.nav ul a:hover,.nav ul a.on{border-color:var(--accent)}
+input[type=range]{accent-color:var(--accent)}
+.work h3{color:var(--accent)}
+.dark .work h3{color:var(--white)}
+.head h2::after,.split h2::after{content:"";display:block;width:72px;height:3px;background:var(--accent);margin-top:18px}
+.dark .head h2::after{background:var(--white)}
+#get{background:var(--accent)}
+.close .btn:hover{color:var(--white);background:transparent}
+.terms div{border-top-color:rgba(255,255,255,.55)}
+.heroA .btn:hover{background:var(--white)}
+/* preview switcher */
+[data-hero="b"] .hA,[data-hero="a"] .hB{display:none}
+.pick{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:80;background:var(--white);border:1px solid var(--ink);padding:10px 12px;display:grid;gap:8px;font-size:.82rem;max-width:calc(100vw - 24px)}
+.pick div{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.pick span{width:92px;color:var(--soft)}
+.pick button{font:400 .82rem var(--f);padding:.35rem .6rem;border:1px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer}
+.pick button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.pick .x{justify-self:end}
+
+@media(min-width:861px){.heroA::after{background:linear-gradient(to right,rgba(244,245,245,.97) 0%,rgba(244,245,245,.93) 40%,rgba(244,245,245,.55) 56%,rgba(244,245,245,0) 76%)}.heroA{align-items:center}.heroA h1{max-width:10ch;font-size:clamp(3rem,6.4vw,6rem)}.heroA .under{flex-direction:column;align-items:flex-start}}
+
+@media(max-width:860px){.heroA{display:block;min-height:0}.heroA>img{position:static;height:48vh}.heroA::after{display:none}.heroA .wrap{padding-block:28px 40px}.pick{font-size:.74rem;padding:8px;gap:5px}.pick span{width:auto}.pick button{font-size:.74rem;padding:.25rem .45rem}}
+
+.trio{grid-template-columns:1fr 1.7fr 1fr}
+.trio .c img{object-position:38% 50%}
+@media(max-width:860px){.trio{grid-template-columns:1fr 1fr;height:auto}.trio figure{height:38vh}.trio .c{grid-column:1/-1;order:-1;height:34vh}}
+
+.help ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);column-gap:56px;border-top:1px solid var(--accent)}
+.help li{padding:18px 0;border-bottom:1px solid var(--line);font-weight:300;font-size:clamp(1.15rem,2vw,1.6rem)}
+@media(max-width:860px){.help ul{grid-template-columns:1fr}}
+
+.feel>figure{position:relative;min-height:640px}
+.feel>figure img{position:absolute;inset:0;object-position:60% 60%}
+@media(max-width:860px){.feel>figure{min-height:460px}}
+
+footer{font-size:.75rem;display:grid;gap:10px}
+.legal{display:flex;gap:6px 20px;flex-wrap:wrap}
+.legal button{background:none;border:0;padding:4px 0;font:400 .72rem var(--f);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);cursor:pointer;border-bottom:1px solid transparent}
+.legal button:hover{color:var(--accent);border-color:var(--accent)}
+.doc{max-width:min(640px,calc(100vw - 32px));max-height:82vh;border:1px solid var(--line);padding:clamp(20px,4vw,44px);color:var(--ink);background:var(--white);font-size:.95rem}
+.doc::backdrop{background:rgba(35,39,42,.6)}
+.doc h2{font-size:1.9rem;margin-bottom:18px}
+.doc h4{margin:18px 0 4px;font-weight:500;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+.doc .upd{margin-top:22px;color:var(--soft);font-size:.82rem}
+.doc form{float:right;margin:0}
+.shut{font:500 .72rem var(--f);letter-spacing:.18em;text-transform:uppercase;background:none;border:1px solid var(--ink);padding:.45rem .8rem;cursor:pointer;color:var(--ink)}
+.doc h2{clear:both}
+
+.trio{grid-template-columns:repeat(3,1fr);height:auto}
+.trio figure,.trio .c{aspect-ratio:2/3;height:auto;grid-column:auto;order:0}
+.trio .c img,.trio img{object-position:50% 50%}
+.contacts{display:flex;gap:12px;flex-wrap:wrap}
+.contacts .btn{text-transform:none;letter-spacing:.04em;font-size:.95rem}
+@media(max-width:860px){.trio{grid-template-columns:repeat(3,1fr);gap:2px}.trio figure,.trio .c{height:auto}}
+
+.book{margin-bottom:36px}
+.cap{margin-top:6px;color:var(--soft);font-size:.95rem}
+.cap b{font-weight:500;color:var(--ink)}
+.steps.three{grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,48px)}
+.howpic{margin-top:clamp(36px,5vw,64px)}
+.whyme{background:var(--white)}
+.whyme .wrap{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+.whyme p{font-size:1.25rem;font-weight:300;margin-bottom:16px}
+@media(max-width:860px){.steps.three,.whyme .wrap{grid-template-columns:1fr}}
+</style></head><body>
+<header class="nav" id="top"><div class="wrap"><a class="brand" href="#top">Alina Shikut<span>Spatial Experience for hotels · worldwide</span></a>
+<ul id="links"><li><a href="#work">Works</a></li><li><a href="#how">How I work</a></li><li><a href="#services">Services</a></li></ul>
+<a class="btn" href="#get">3 free observations</a></div></header>
+<main>
+<div class="trio"><figure><img src="img/wave-hero.jpg" alt="Mirror and light installation in water"></figure><figure class="c"><img src="img/bar-hall.jpg" alt="Brass bar counter, red chairs and hanging lamps"></figure><figure><img src="img/porc-bowl.jpg" alt="White porcelain bowl with cobalt glaze"></figure></div>
+<div class="wrap heroB"><p class="lead">Spatial Experience for hotels · worldwide</p><h1>Your hotel can feel better and book more</h1><div class="under"><p>I see your hotel the way a guest does, show you what costs you bookings, and what to fix first.</p><a class="btn" href="#get">Get 3 free observations</a></div></div>
+<div class="split feel"><figure><img src="img/pendant-room.jpg" alt="Living room with a pendant light made of open frames" loading="lazy"></figure>
+<div class="txt"><h2>Guests book a feeling, not a list of amenities</h2><p>When every listing shows the same pool and the same white bed, guests compare price. A place with its own point of view gives them another reason to choose it, and to book it directly.</p><p>I shape that point of view through space, light, objects and the story they tell together.</p></div></div>
+<section class="help"><div class="wrap"><div class="head"><h2>What I can help with</h2><p>One project, or an extra creative mind next to your team.</p></div><ul><li>Concept and positioning of the place</li><li>Interiors, light and styling</li><li>Tableware, objects and printed pieces</li><li>Art installations and guest moments</li><li>Photo and video direction</li><li>Website and listing review</li><li>Guest journey, arrival to check-out</li><li>Opening a new property</li></ul></div></section>
+<section id="payback"><div class="wrap"><h2>A better rating lets you charge more</h2>
+<div class="stats"><div class="stat"><div class="n">+11.2%</div><p>higher price for one extra rating point, with the same occupancy</p></div><div class="stat"><div class="n">+0.89%</div><p>higher nightly rate for each 1% rise in the review index</p></div><div class="stat"><div class="n">+1.42%</div><p>more revenue per available room for each 1% rise</p></div></div>
+<p class="src">Source: Cornell Center for Hospitality Research, online reviews and hotel performance (Anderson, 2012). Strongest for midscale and upper-midscale hotels. Results vary by hotel and market.</p>
+<div class="calc" aria-label="Payback estimate">
+        <div>
+          <h3>What could it mean for your hotel?</h3>
+          <div class="field"><label for="rooms">Rooms <output id="o-rooms">20</output></label><input id="rooms" type="number" min="1" max="500" value="20"></div>
+          <div class="field"><label for="adr">Nightly rate, USD <output id="o-adr">120</output></label><input id="adr" type="number" min="10" max="3000" value="120"></div>
+          <div class="field"><label for="occ">Occupancy <output id="o-occ">60%</output></label><input id="occ" type="range" min="20" max="95" value="60"></div>
+          <div class="field"><label for="lift">Rating improvement <output id="o-lift">+0.2</output></label><input id="lift" type="range" min="0.1" max="0.6" step="0.1" value="0.2"></div>
+          <div class="field"><label for="share">How much of the published effect to count <output id="o-share">50%</output></label><input id="share" type="range" min="10" max="100" step="10" value="50"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <p class="label">Extra revenue per year</p>
+          <div class="big" id="gain">$0</div>
+          <div class="row"><span>Nightly rate rises by</span><b id="adrUp">0%</b></div>
+          <div class="row"><span>Extra per month</span><b id="perMonth">$0</b></div>
+          <div class="row"><span>Room-by-Room Review pays back in</span><b id="pb1">0</b></div>
+          <div class="row"><span>Audit ($1,500) pays back in</span><b id="pb2">0</b></div>
+          <p class="fine">Rooms × 365 × occupancy × rate × 11.2% × rating lift × share counted. A planning estimate, not a promise.</p>
+        </div>
+      </div>
+</div></section>
+
+<div id="work">
+<div class="dark"><div class="wrap work" style="padding-block:clamp(64px,9vw,120px)">
+ <div class="head"><h2>Works</h2><p>Objects, installations and interior concepts.</p></div>
+ <h3>Meyerhold Bar · interior concept</h3>
+ <div class="row "><figure style="--r:0.743"><img src="img/bar-door.jpg" alt="Opening into the bar hall with red chairs and glass doors" width="1142" height="1536" loading="lazy"></figure><figure style="--r:1.928"><img src="img/bar-table.jpg" alt="Two glasses of wine and a brass lamp on a dark table" width="1184" height="614" loading="lazy"></figure><figure style="--r:1.283"><img src="img/bar-counter.jpg" alt="Brass bar counter with stools and bottle shelves" width="1600" height="1247" loading="lazy"></figure><figure style="--r:0.552"><img src="img/bar-hall.jpg" alt="Brass bar counter, red chairs and hanging lamps" width="953" height="1728" loading="lazy"></figure></div>
+</div></div>
+<div class="wrap work">
+ <h3>Porcelain</h3>
+ <div class="row "><figure style="--r:1.676"><img src="img/porc-window.jpg" alt="Small porcelain bowls with irises on yellow, in window light" width="1123" height="670" loading="lazy"></figure><figure style="--r:0.824"><img src="img/porc-drink.jpg" alt="A woman drinking from a porcelain bowl" width="552" height="670" loading="lazy"></figure></div>
+ <div class="row "><figure style="--r:1.081"><img src="img/porc-berries.jpg" alt="Porcelain bowls with strawberries on a white floor" width="335" height="310" loading="lazy"></figure><figure style="--r:0.813"><img src="img/porc-stack.jpg" alt="Stack of white porcelain bowls on blue" width="514" height="632" loading="lazy"></figure><figure style="--r:1.077"><img src="img/porc-shadow.jpg" alt="Porcelain plate under a palm leaf shadow" width="337" height="313" loading="lazy"></figure></div>
+</div>
+<div class="wrap work">
+ <h3>Installations</h3>
+ <div class="row "><figure style="--r:2.732"><img src="img/wave-wide.jpg" alt="Rows of mirrors on rods standing in the water by a sandy shore" width="1123" height="411" loading="lazy"></figure></div>
+ <div class="row "><figure style="--r:1.504"><img src="img/wave-close.jpg" alt="Close view of one mirror and light" width="561" height="373" loading="lazy"></figure><figure style="--r:1.485"><img src="img/wave-mid.jpg" alt="Rows of mirrors against the water" width="554" height="373" loading="lazy"></figure></div>
+ <div class="row "><figure style="--r:1.334"><img src="img/mirror-path.jpg" alt="Mirror columns among trees along a park path, visualisation" width="1067" height="800" loading="lazy"></figure><figure style="--r:1.334"><img src="img/mirror-close.jpg" alt="Mirror columns reflecting a forest, visualisation" width="1067" height="800" loading="lazy"></figure></div>
+</div>
+<div class="wrap work">
+ <h3>Books</h3>
+ <div class="book">
+ <div class="row "><figure style="--r:0.709"><img src="img/china-hand.jpg" alt="Hand holding a spiral-bound dark blue book" width="1120" height="1580" loading="lazy"></figure><figure style="--r:1.414"><img src="img/china-flip.jpg" alt="Hands leafing through a book about blue and white ceramics" width="1123" height="794" loading="lazy"></figure><figure style="--r:1.414"><img src="img/china-tabs.jpg" alt="Close view of the section pages" width="1123" height="794" loading="lazy"></figure><figure style="--r:1.414"><img src="img/china-pages.jpg" alt="Spread with blue floral tile paintings" width="1123" height="794" loading="lazy"></figure></div>
+ <p class="cap"><b>Made in China.</b> A visual study of how China shaped cobalt-blue ceramics around the world. Book design.</p>
+ </div>
+ <div class="book">
+ <div class="row "><figure style="--r:1.500"><img src="img/luk-cover.jpg" alt="White book with a circle on the cover and screw binding" width="1600" height="1067" loading="lazy"></figure><figure style="--r:1.500"><img src="img/luk-hands.jpg" alt="Hands leafing through a book of painted manhole covers" width="1600" height="1067" loading="lazy"></figure><figure style="--r:1.500"><img src="img/luk-detail.jpg" alt="Close-up of the cover and screws" width="1600" height="1067" loading="lazy"></figure></div>
+ <p class="cap"><b>Manhole (Люк).</b> A visual study of manhole covers in Japan and beyond. Book design.</p>
+ </div>
+</div>
+<div class="wrap work">
+ <h3>Light and furniture</h3>
+ <div class="row "><figure style="--r:0.705"><img src="img/pendant.jpg" alt="Pendant lamp made of three open frames" width="560" height="794" loading="lazy"><figcaption>Frame pendant · light concept after Sol LeWitt</figcaption></figure><figure style="--r:0.986"><img src="img/lamp.jpg" alt="Cut-out lantern lit from inside" width="1588" height="1610" loading="lazy"><figcaption>Cut-out lantern · interlocking panels</figcaption></figure></div>
+ <div class="sheet"><div class="row "><figure style="--r:1.441"><img src="img/lamp-drawing.jpg" alt="Technical drawing of the lantern panels" width="850" height="590" loading="lazy"><figcaption>Lantern · drawing of the panels</figcaption></figure><figure style="--r:1.186"><img src="img/chair-drawing.jpg" alt="Unfolded drawing of a cardboard chair" width="670" height="565" loading="lazy"><figcaption>Cardboard lounge chair · unfolded drawing</figcaption></figure></div></div>
+ <div class="row "><figure style="--r:0.708"><img src="img/sign-chair.jpg" alt="Alina on a chair made from a recycled road sign" width="562" height="794" loading="lazy"><figcaption>SIGN chair · made from a recycled road sign</figcaption></figure><figure style="--r:1.414"><img src="img/tetra-detail.jpg" alt="One seat of the pyramid beside its drawing" width="1123" height="794" loading="lazy"><figcaption>Tetra · seat and its drawing</figcaption></figure></div>
+ <div class="row "><figure style="--r:2.829"><img src="img/tetra-render.jpg" alt="Black pyramid with four built-in seats, two views" width="1123" height="397" loading="lazy"><figcaption>Tetra · four-seat street object, concept</figcaption></figure></div>
+</div>
+</div>
+<section id="how"><div class="wrap"><div class="head"><h2>How I work</h2></div><ol class="steps three">
+<li><b>Find</b><p>I read your reviews and go through your photos, website and listings as a guest choosing where to stay.</p></li>
+<li><b>Fix</b><p>Layout, light, styling and details. I mark the changes on your own photos and plans.</p></li>
+<li><b>Agree</b><p>You get a ranked action list and a call with your team to go through it.</p></li></ol>
+<figure class="howpic"><img src="img/me.jpg" alt="Alina studying building plans by a window" loading="lazy"></figure></div></section>
+<section class="whyme"><div class="wrap"><h2>Why me</h2><div><p>10 years as an art director. 7 years designing spaces. Curator and designer, trained at HSE Art and Design School.</p><p>I work worldwide. Remote first, and I can travel to your property by agreement.</p></div></div></section>
+<section id="services"><div class="wrap"><div class="head"><h2>Services</h2><p>Three ways to start. Fixed scope, fixed price.</p></div>
+<div class="svcs">
+        <details class="svc" open>
+          <summary><span class="label mode">Remote</span><h3>Room-by-Room Review <span class="label tag">Best first step</span></h3><span class="price">from $490</span></summary>
+          <div class="body"><div>
+            <p class="lead">I go through your website, photos, listings and guest reviews, and show you what costs you bookings and what to fix first.</p>
+            <div class="cols">
+              <div><b>What I do</b><ul><li>Read your reviews for what guests say about the space</li><li>Check your photos, website, booking pages and Instagram as a guest would</li></ul></div>
+              <div><b>What you get</b><ul><li>A written review of 6–8 pages with proof from your own reviews and photos</li><li>Fixes ranked by cost: this week, this month, later</li></ul></div>
+            </div>
+            <p class="pay">5 working days · paid upfront</p>
+          </div></div>
+        </details>
+        <details class="svc">
+          <summary><span class="label mode">Remote</span><h3>Design &amp; Experience Audit</h3><span class="price">$1,500–2,500</span></summary>
+          <div class="body"><div>
+            <p class="lead">A full analysis of your spaces, visuals and guest journey, for an open hotel or a project before opening.</p>
+            <div class="cols">
+              <div><b>What I do</b><ul><li>Study the materials your team sends: photos, a video walkthrough, floor plans, renders, guest feedback</li><li>Walk the guest journey from arrival to check-out</li></ul></div>
+              <div><b>What you get</b><ul><li>A written audit with changes ranked by cost and impact</li><li>A presentation and a call with your team</li></ul></div>
+            </div>
+            <p class="pay">7 working days · price by project size · paid upfront</p>
+          </div></div>
+        </details>
+        <details class="svc">
+          <summary><span class="label mode">Remote</span><h3>Ongoing Advisory</h3><span class="price">$600–800 / mo</span></summary>
+          <div class="body"><div>
+            <p class="lead">A part-time design and marketing mind for your hotel, without a hire.</p>
+            <div class="cols">
+              <div><b>$600 a month</b><ul><li>2 calls a month</li><li>Written recommendations after each</li></ul></div>
+              <div><b>$800 a month</b><ul><li>4 calls a month</li><li>Written recommendations and chat answers on working days</li></ul></div>
+            </div>
+            <p class="pay">Paid monthly in advance</p>
+          </div></div>
+        </details>
+      </div>
+      <p class="onsite"><b>On-site work, by agreement.</b> Styling days, content shoots and short design residencies are available only by agreement, and only once all local work authorizations are in place. They are arranged together with a local host company. Get in touch to see whether this fits your property.</p>
+</div></section>
+<div class="dark" id="get"><section class="wrap close"><h2>Send me your hotel's link. I send back 3 observations.</h2><p>Have a project in mind, or just a feeling that something is off? Start here. Free, short and honest.</p>
+<div class="contacts"><a class="btn" href="mailto:shikutphoto@gmail.com">shikutphoto@gmail.com</a><a class="btn" href="https://t.me/ashikut" target="_blank" rel="noopener">Telegram @ashikut</a><a class="btn" href="https://wa.me/79056345608" target="_blank" rel="noopener">WhatsApp +7 905 634 56 08</a></div><span id="cta-link" hidden></span><span id="contact" hidden></span>
+<div class="terms"><div><b>1. You send</b>Materials and context about your hotel.</div><div><b>2. I deliver</b>The review or audit remotely, in the agreed time.</div><div><b>3. We talk</b>Next steps on a call. Payment by bank transfer.</div></div></section></div>
+</main>
+<footer class="wrap"><p>Alina Shikut · Spatial Experience for hotels · Worldwide, remote and on site by agreement · Prices in USD</p><nav class="legal" aria-label="Legal"><button type="button" data-doc="privacy">Privacy policy</button><button type="button" data-doc="cookies">Cookie policy</button><button type="button" data-doc="terms">Terms of use</button><button type="button" data-doc="copyright">Copyright</button></nav><p class="c">© 2026 Alina Shikut. All rights reserved.</p></footer>
+<dialog class="doc" id="doc-privacy" aria-labelledby="h-privacy"><form method="dialog"><button class="shut">Close</button></form><h2 id="h-privacy">Privacy policy</h2><h4>Who is responsible</h4><p>Alina Shikut ("I"), working under the name Spatial Experience for hotels, is the controller of the data described here. To reach me about your data, write to shikutphoto@gmail.com.</p><h4>What this page collects</h4><p>I have not added any forms, accounts, analytics or advertising trackers to this page. The payback calculator runs in your browser, and the numbers you enter are not sent to me.</p><h4>Third parties</h4><p>This page is hosted on GitHub Pages, a service of GitHub, Inc., which may log technical data such as your IP address under its own privacy policy. Fonts are served from this site. If you contact me by email, Telegram or WhatsApp, that provider also processes your message under its own terms.</p><h4>When you write to me</h4><p>I use your name, contact details, messages and materials to answer you, prepare a proposal and do the work we agree on. The legal basis is taking steps at your request before a contract and performing it, and my legitimate interest in replying to business enquiries. I do not sell your data or share it for marketing. I use email, messaging and cloud service providers to do this work.</p><h4>International transfers</h4><p>I work remotely, and my service providers may process data in countries other than yours, including countries whose data protection rules differ from those where you are.</p><h4>Please do not send guest data</h4><p>Remove names, faces, booking details and other personal data of guests and staff from materials unless we have agreed otherwise in writing.</p><h4>How long I keep it</h4><p>Enquiries that do not become a project are deleted within 12 months. Project files and invoices are kept as long as the project and accounting or legal rules require.</p><h4>Your rights</h4><p>You can ask for access to your data, a copy of it, its correction or deletion, or limits on its use, and you can object to processing based on legitimate interest. Where processing is based on consent, you can withdraw it. You can also complain to your local data protection authority.</p><p class="upd">Last updated: December 2026</p></dialog><dialog class="doc" id="doc-cookies" aria-labelledby="h-cookies"><form method="dialog"><button class="shut">Close</button></form><h2 id="h-cookies">Cookie policy</h2><h4>Cookies</h4><p>I have not added any cookies, tracking or advertising tools to this page.</p><h4>The hosting platform</h4><p>The platform that hosts the page may set its own cookies or similar technologies, governed by its own policy.</p><h4>Your control</h4><p>You can block or delete cookies in your browser settings. Blocking them may affect how the platform works.</p><p class="upd">Last updated: December 2026</p></dialog><dialog class="doc" id="doc-terms" aria-labelledby="h-terms"><form method="dialog"><button class="shut">Close</button></form><h2 id="h-terms">Terms of use</h2><h4>Information only</h4><p>This page describes services and prices. It is not a contract or a binding offer. Scope, price, timing and payment are agreed in writing for each project. Prices are in US dollars and may change until agreed in writing. Taxes and bank fees are set out in the agreement.</p><h4>Estimates</h4><p>The payback calculator and the research figures are planning estimates. Results vary by hotel and market, and no increase in rating, rate or revenue is guaranteed. They are not financial or investment advice. Check the assumptions against your own data before making decisions.</p><h4>Scope of advice</h4><p>My reviews and concepts concern design and guest experience. They are not architectural, engineering, fire safety, accessibility, legal or tax advice. The hotel is responsible for checking any change with qualified local professionals before carrying it out.</p><h4>Concepts</h4><p>Works marked as concepts or visualisations are design proposals, not completed buildings. Some visualisations are created with the help of AI tools.</p><h4>On-site work</h4><p>On-site work is offered only by separate written agreement, and only where local law allows it and all required work authorizations are in place beforehand.</p><h4>Your materials</h4><p>Materials you send remain yours. You confirm that you have the right to share them. I treat non-public information as confidential, use it only for your project and do not publish it or show it in a portfolio without your written permission.</p><h4>Deliverables</h4><p>Rights to use the work I prepare for you are set out in our written agreement and pass after full payment.</p><h4>Liability</h4><p>This page is provided as is. To the extent the law allows, I am not liable for losses arising from reliance on it. Liability for paid work is set out in the written agreement.</p><p class="upd">Last updated: December 2026</p></dialog><dialog class="doc" id="doc-copyright" aria-labelledby="h-copyright"><form method="dialog"><button class="shut">Close</button></form><h2 id="h-copyright">Copyright</h2><h4>Ownership</h4><p>© 2026 Alina Shikut. All rights reserved. Unless stated otherwise, the text, designs and original images on this page may not be copied, reused or published without written permission.</p><h4>Research books</h4><p>Historical and reference images reproduced inside the research books belong to their respective owners. If you are a rights holder and have a concern, write to shikutphoto@gmail.com and I will respond promptly.</p><p class="upd">Last updated: December 2026</p></dialog><script>document.querySelectorAll("[data-doc]").forEach(function(b){b.addEventListener("click",function(){document.getElementById("doc-"+b.dataset.doc).showModal()})});document.querySelectorAll("dialog.doc").forEach(function(d){d.addEventListener("click",function(e){if(e.target===d)d.close()})});</script>
+<script>
+// Fill in when ready. Empty values show "Reply to the message you received".
+var CONTACT = { email: "", instagram: "" };
+(function(){
+  function $(i){return document.getElementById(i)}
+  var c=$('contact'), link=$('cta-link'), parts=[];
+  if(CONTACT.email) parts.push(CONTACT.email); if(CONTACT.instagram) parts.push(CONTACT.instagram);
+  if(parts.length){ c.textContent=parts.join('  ·  '); if(CONTACT.email) link.href='mailto:'+CONTACT.email; link.textContent='Write to me'; }
+  var links=document.querySelectorAll('#links a'), map={};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('on')}); var a=map[e.target.id]; if(a) a.classList.add('on'); } }); },{rootMargin:'-45% 0px -50% 0px'});
+    Object.keys(map).forEach(function(id){ var el=$(id); if(el) io.observe(el); });
+  }
+  function fmt(n){return '$'+Math.round(n).toLocaleString('en-US')}
+  function months(cost,pm){ if(pm<=0) return '–'; var m=cost/pm; if(m<1) return Math.max(1,Math.round(m*30))+' days'; return m.toFixed(1)+' months'; }
+  function calc(){
+    var rooms=Math.max(1,+$('rooms').value||0), adr=Math.max(0,+$('adr').value||0), occ=(+$('occ').value)/100, lift=+$('lift').value, share=(+$('share').value)/100;
+    $('o-rooms').textContent=rooms; $('o-adr').textContent=adr; $('o-occ').textContent=Math.round(occ*100)+'%'; $('o-lift').textContent='+'+lift.toFixed(1); $('o-share').textContent=Math.round(share*100)+'%';
+    var up=0.112*lift*share, gain=rooms*365*occ*adr*up;
+    $('gain').textContent=fmt(gain); $('adrUp').textContent='+'+(up*100).toFixed(1)+'%'; $('perMonth').textContent=fmt(gain/12);
+    $('pb1').textContent=months(490,gain/12); $('pb2').textContent=months(1500,gain/12);
+  }
+  ['rooms','adr','occ','lift','share'].forEach(function(i){ $(i).addEventListener('input',calc); });
+  calc();
+})();
+</script>
+
+</body></html>
