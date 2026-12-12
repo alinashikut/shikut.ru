@@ -227,6 +227,18 @@ footer{font-size:.75rem;display:grid;gap:10px}
 @media(max-width:860px){.cases{grid-template-columns:1fr}}
 
 .casepic{margin-top:10px}
+
+.evgal{margin-top:clamp(40px,6vw,72px)}
+.evgal h3{margin-bottom:18px;color:var(--accent)}
+
+/* smaller photos everywhere below the first screen */
+.wrap.work{max-width:840px}
+.evgal{max-width:800px;margin-left:auto;margin-right:auto}
+.howpic{max-width:680px;margin-left:auto;margin-right:auto}
+.casepic{max-width:230px}
+.artme{max-width:180px}
+@media(min-width:861px){.split.feel{grid-template-columns:2fr 3fr}.feel>figure{min-height:460px}}
+@media(max-width:860px){.row>figure{flex:1 1 calc(var(--r)*130px)}.feel>figure{min-height:320px}.casepic{max-width:200px}.howpic{max-width:100%}}
 </style></head><body>
 <header class="nav" id="top"><div class="wrap"><a class="brand" href="#top">Alina Shikut<span>Spatial Experience for hotels · worldwide</span></a>
 <ul id="links"><li><a href="#cases">Cases</a></li><li><a href="#work">Works</a></li><li><a href="#how">How I work</a></li><li><a href="#services">Services</a></li></ul>
@@ -261,7 +273,11 @@ footer{font-size:.75rem;display:grid;gap:10px}
       </div>
 </div></section>
 
-<section id="cases"><div class="wrap"><div class="head"><h2>Cases</h2><p>Spaces and experiences I built from zero. Figures come from my own project records.</p></div><div class="cases"><article><p class="when">2024 · concept author</p><h3>Wellness hotel concept</h3><p class="what">A developer had an empty wing of a building. I turned it into a boutique wellness hotel for short private stays: each room with its own mood, light and sound, planned for guests and for daily operations. Architects took it to full renders. Not yet built.</p><ul><li><b>7</b><span>room concepts</span></li><li><b>0→1</b><span>from empty floor and brief to layout and renders</span></li></ul></article><article><p class="when">2019–2023 · visual communication director</p><h3>Wellness event community</h3><p class="what">Name and identity, venue zoning, guest routes, maps, art installations and the build of large wellness events.</p><ul><li><b>6,000+</b><span>unique guests</span></li><li><b>×20</b><span>average VIP ticket</span></li><li><b>×2</b><span>fewer guests lost on site after I designed the maps</span></li></ul></article><article><p class="when">2022–2025 · CEO and design lead</p><h3>Premium wellness evenings</h3><p class="what">Small-format evenings for entrepreneurs: concept, brand, service design, pricing and a team of 70.</p><ul><li><b>95%</b><span>guest satisfaction</span></li><li><b>21</b><span>days from idea to a launched brand and first event</span></li><li><b>×3</b><span>average ticket, 2023 to 2025</span></li></ul><figure class="casepic"><img src="img/case-hall.jpg" alt="Candlelit table in a tall hall with a chandelier and stained-glass windows, lit in violet" loading="lazy"></figure></article></div></div></section>
+<section id="cases"><div class="wrap"><div class="head"><h2>Cases</h2><p>Spaces and experiences I built from zero. Figures come from my own project records.</p></div><div class="cases"><article><p class="when">2024 · concept author</p><h3>Wellness hotel concept</h3><p class="what">A developer had an empty wing of a building. I turned it into a boutique wellness hotel for short private stays: each room with its own mood, light and sound, planned for guests and for daily operations. Architects took it to full renders. Not yet built.</p><ul><li><b>7</b><span>room concepts</span></li><li><b>0→1</b><span>from empty floor and brief to layout and renders</span></li></ul></article><article><p class="when">2019–2023 · visual communication director</p><h3>Wellness event community</h3><p class="what">Name and identity, venue zoning, guest routes, maps, art installations and the build of large wellness events.</p><ul><li><b>6,000+</b><span>unique guests</span></li><li><b>×20</b><span>average VIP ticket</span></li><li><b>×2</b><span>fewer guests lost on site after I designed the maps</span></li></ul></article><article><p class="when">2022–2025 · CEO and design lead</p><h3>Premium wellness evenings</h3><p class="what">Small-format evenings for entrepreneurs: concept, brand, service design, pricing and a team of 70.</p><ul><li><b>95%</b><span>guest satisfaction</span></li><li><b>21</b><span>days from idea to a launched brand and first event</span></li><li><b>×3</b><span>average ticket, 2023 to 2025</span></li></ul><figure class="casepic"><img src="img/case-hall.jpg" alt="Candlelit table in a tall hall with a chandelier and stained-glass windows, lit in violet" loading="lazy"></figure></article></div><div class="evgal"><h3>Event spaces and installations</h3>
+<div class="row "><figure style="--r:1.501"><img src="img/ev-vault.jpg" alt="Vaulted brick hall with green light projections, plants and a lit arch" width="1400" height="933" loading="lazy"></figure><figure style="--r:1.501"><img src="img/ev-drums.jpg" alt="Sound circle with drums and singing bowls under a macrame lamp" width="1400" height="933" loading="lazy"></figure></div>
+<div class="row "><figure style="--r:1.478"><img src="img/ev-organ.jpg" alt="Installation of metal pipes like an organ, lit in violet" width="1280" height="866" loading="lazy"></figure><figure style="--r:0.666"><img src="img/ev-table.jpg" alt="Fruit and candle table among plants with an orange light" width="1333" height="2000" loading="lazy"></figure></div>
+<div class="row "><figure style="--r:1.392"><img src="img/ev-tea.jpg" alt="Tea ceremony under a white canopy in a pink-lit brick vault" width="1400" height="1006" loading="lazy"></figure><figure style="--r:1.091"><img src="img/ev-street.jpg" alt="Bright pink posters on a brick wall as a street campaign" width="900" height="825" loading="lazy"></figure></div>
+</div></div></section>
 <div id="work">
 <div class="dark"><div class="wrap work" style="padding-block:clamp(64px,9vw,120px)">
  <div class="head"><h2>Works</h2><p>Objects, installations and interior concepts.</p></div>
@@ -292,6 +308,12 @@ footer{font-size:.75rem;display:grid;gap:10px}
  <div class="row "><figure style="--r:1.500"><img src="img/luk-cover.jpg" alt="White book with a circle on the cover and screw binding" width="1600" height="1067" loading="lazy"></figure><figure style="--r:1.500"><img src="img/luk-hands.jpg" alt="Hands leafing through a book of painted manhole covers" width="1600" height="1067" loading="lazy"></figure><figure style="--r:1.500"><img src="img/luk-detail.jpg" alt="Close-up of the cover and screws" width="1600" height="1067" loading="lazy"></figure></div>
  <p class="cap"><b>Manhole (Люк).</b> A visual study of manhole covers in Japan and beyond. Book design.</p>
  </div>
+</div>
+<div class="wrap work">
+ <h3>Painting, murals and textile</h3>
+ <div class="row "><figure style="--r:0.750"><img src="img/art-canvas1.jpg" alt="Alina painting a canvas with a blue figure, leaves and a moon" width="1080" height="1440" loading="lazy"></figure><figure style="--r:0.562"><img src="img/art-momo.jpg" alt="Alina painting a stencil mural of a child with dumplings" width="1080" height="1920" loading="lazy"></figure><figure style="--r:0.667"><img src="img/art-canvas2.jpg" alt="Painting at work in the studio, a blue figure framed by leaves" width="1080" height="1620" loading="lazy"></figure></div>
+ <div class="row "><figure style="--r:1.499"><img src="img/art-yard.jpg" alt="Painting a bench in a courtyard with residents nearby" width="1300" height="867" loading="lazy"></figure><figure style="--r:1.335"><img src="img/art-detail.jpg" alt="Close-up of a painted bench with a heart and drip lines" width="1400" height="1049" loading="lazy"></figure></div>
+ <div class="row "><figure style="--r:0.750"><img src="img/art-weaving.jpg" alt="Small woven wall hanging on a carved wooden door" width="1400" height="1867" loading="lazy"></figure><figure style="--r:1.501"><img src="img/art-bench.jpg" alt="Alina beside the finished painted bench" width="1400" height="933" loading="lazy"></figure><figure style="--r:1.501"><img src="img/art-paint.jpg" alt="Alina priming a park bench with a brush" width="1400" height="933" loading="lazy"></figure></div>
 </div>
 <div class="wrap work">
  <h3>Light and furniture</h3>
